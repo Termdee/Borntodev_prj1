@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="deco.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-in page</title>
+</head>
+<body>
+    <form onsubmit="check()">
+        <div class="box">
+            <img src="pics/passkey_60dp_E3E3E3_FILL0_wght400_GRAD0_opsz48.png">
+            <h1>Hello!</h1><br>
+            <p>First time here? Lets sing in!</p><br>
+            <div class="input-box">
+                <input class="color_check" type="text" name="username" id="users" placeholder="  Username" required>
+            </div><br>
+            <div class="input-box">
+                <input class="color_check" type="email" name="mail" id="email" placeholder="  Email" required>
+            </div><br>
+            <div class="input-box">
+                <input class="color_check" type="password" name="password" id="Fpassword" placeholder="  Password" required>
+            </div><br>
+            <div class="input-box">
+                <input class="color_check" type="password" name="second_password" id="Spassword" placeholder="  Confirm Password">
+            </div><br>
+            <div class="options2">
+                <a href="login.html">Had and account? Click here!</a>
+            </div><br>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    <script>
+        function check(){
+        const fpass = document.getElementById("Fpassword") ;
+        const spass = document.getElementById("Spassword") ;
+        if(fpass.value !== spass.value){
+            alert("Please check your passwords again!") ;
+            return false ;
+        }else{
+            return true ;
+        }
+      }
+    </script>
+</body>
+</html>

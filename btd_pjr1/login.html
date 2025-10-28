@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="deco.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-in page</title>
+</head>
+<body>
+    <div class="visibility">
+        <img src="pics/visibility_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" onclick="visibility()" style="cursor: pointer;">
+    </div>
+    <form>
+        <div class="box">
+            <img src="pics/input_60dp_E3E3E3_FILL0_wght400_GRAD0_opsz48.png">
+        <h1>Welcome back</h1><br>
+        <p>Please Log in</p><br>
+        <div class="input-box">
+            <input class="color_check" type="text" name="username" id="users" placeholder="  Username" required>
+        </div><br>
+        <div class="input-box">
+            <input class="color_check" type="password" name="password" id="password_log" placeholder="  Password" required>
+        </div><br>
+        <div class="options">
+            <label><input type="checkbox" />Remember me?</label>
+            <a href="signin.html">Dont have an account?</a>
+        </div><br>
+        <button type="submit"><label>Submit</label></button>
+    </div>
+    </form>
+    <script>
+        function visibility() {
+            var x = document.getElementById("password_log") ;
+            if(x.type==="password"){
+                x.type="text";
+            }else{
+                x.type="password"
+            }
+        }
+    </script>
+</body>
+</html>

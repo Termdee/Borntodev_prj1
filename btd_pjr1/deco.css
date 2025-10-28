@@ -1,0 +1,127 @@
+* {
+    padding: 0;
+    margin:0;
+}
+.visibility{
+    z-index: 1;
+    position: relative;
+    top:70px;
+    left:290px;
+}
+.text{
+    font-family: "Chakra Petch", sans-serif;
+    color: white ;
+    border-style: solid;
+    border-radius: 5px;
+    padding:5px;
+}
+body {
+    height: 100vh;
+    background: url("pics/IMG_1499.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat ;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.box {
+    font-family: "Chakra Petch", sans-serif;
+    border-radius:10px;
+    box-shadow: 0 0 5px 0;
+    background: inherit;
+    backdrop-filter: blur(15px);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    padding: 20px;
+}
+.box h1{
+    text-align: center;
+}
+.box p{
+    text-align: center;
+}
+.input-box input:focus{
+    border-color: rgb(41, 122, 253);
+}
+.input-box input:hover{
+    border-color: rgb(41,122,253);
+    transition: border .3s ease-in-out;
+}
+::placeholder{
+    color: black ;
+}
+.color_check:not(:placeholder-shown){
+    color:wheat;
+    background:none;
+}
+#users{
+    padding-left: 40px;
+    background: url("pics/account_box_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png") no-repeat 5px center;
+    background-size: 20px 20px;
+    transition: .5s ease-in-out;
+
+}
+#email{
+    padding-left: 40px;
+    background: url("pics/mail_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png") no-repeat 5px center;
+    background-size: 20px 20px;
+    transition: .5s ease-in-out;
+}
+#Fpassword{
+    padding-left: 40px;
+    background-size: 20px 20px;
+    transition: .5s ease-in-out;
+    background: url("pics/lock_open_right_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png") no-repeat 5px center;
+}
+#Spassword{
+    padding-left: 40px;
+    background-size: 20px 20px;
+    transition: .5s ease-in-out;
+    background: url("pics/check_circle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png") no-repeat 5px center;
+}
+#password_log{
+    padding-left: 40px;
+    background-size:15px 15px;
+    transition: .5s ease-in-out;
+    background: url("pics/lock_open_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png") no-repeat 5px center;
+}
+
+.input-box input{
+    all: unset;
+    padding: 5px ;
+    border-radius:15px;
+    border: 2px solid transparent ;
+    box-shadow: 0px 1px 1px 1px black ;
+    transition: border .3s ease-in-out;
+    text-align: left;
+}
+.options{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+.options a, .options2{
+    text-decoration: none;
+}
+.options a:hover , .options2 a:hover{
+    text-decoration: underline;
+}
+button{
+    background: transparent;
+    font-family: "Chakra Petch", sans-serif;
+    padding: 5px ;
+    border-radius: 15px;
+    transition: border .3s ease-in-out;
+    transition: .3s ease-in-out;
+}
+button:hover{
+    background: linear-gradient(135deg,#0034de,#006eff);
+    color:white;
+    border-color: aqua;
+    cursor:pointer;
+}
+.options2 a{
+    text-decoration: none;
+}
